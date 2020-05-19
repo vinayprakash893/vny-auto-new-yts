@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+yts.am	TRUE	/	FALSE	1999999999	PHPSESSID	6k4dmvoicvtmls4ofmnom7oaf7
+.yts.am	TRUE	/	FALSE	1999999999	__cfduid	d21467d6fc5459dcc7c874b84e6e8b4001547531232
+

@@ -1,0 +1,5 @@
+(function(){"use strict";$(document).ready(function(){var scrollPosition=0;$(window).scroll(function(){var scrollTop=$(window).scrollTop();var direction='';if(scrollTop>scrollPosition){direction='down';}else{direction='up';}
+if(scrollTop>=60){$('.scroll-to-top').addClass('go-up');}else{$('.scroll-to-top').removeClass('go-up');}
+$('.scroll-to-top').on('click',function(){$('body,html').stop().animate({scrollTop:0},1000);});if(scrollTop>=220&&direction=='down'){scrollPosition=scrollTop;if($('.main-top-navigation').hasClass('slideOutUp')){return;}
+$('.main-top-navigation').removeClass('slideInDown').addClass('slideOutUp');}else{scrollPosition=scrollTop;if($('.main-top-navigation').hasClass('slideInDown')){return;}
+$('.main-top-navigation').removeClass('slideOutUp').addClass('slideInDown');}});$('#magen-plugin').magenCryptoLiveMarketCap({developmentMode:false,donateWalletAddress:'',setCurrencyMinimumFractionDigits:2,coinHistoryDuration:'180day',showTotalMarketSummary:true,showCoinsRankColumn:true,onReady:function(){$('.loading-screen').remove();}});})})();
